@@ -1,0 +1,41 @@
+[
+  {
+    "account_name": "Andes Mining Demo",
+    "segment": "Enterprise",
+    "country": "Chile",
+    "mrr": 4200,
+    "health_score": 38,
+    "adoption_rate": 24,
+    "last_nps": -40,
+    "open_tickets": 8,
+    "tickets_outside_sla": 3,
+    "last_meeting_days_ago": 35,
+    "main_module": "Reporting"
+  },
+  {
+    "account_name": "Retail Norte Demo",
+    "segment": "SMB",
+    "country": "Mexico",
+    "mrr": 850,
+    "health_score": 55,
+    "adoption_rate": 45,
+    "last_nps": -20,
+    "open_tickets": 4,
+    "tickets_outside_sla": 1,
+    "last_meeting_days_ago": 20,
+    "main_module": "Integrations"
+  },
+  {
+    "account_name": "Logistics Pro Demo",
+    "segment": "Enterprise",
+    "country": "Colombia",
+    "mrr": 3100,
+    "health_score": 86,
+    "adoption_rate": 78,
+    "last_nps": 60,
+    "open_tickets": 1,
+    "tickets_outside_sla": 0,
+    "last_meeting_days_ago": 7,
+    "main_module": "Mobile App"
+  }
+]

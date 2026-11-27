@@ -1,0 +1,11 @@
+{
+  "account_name": "Retail Norte Demo",
+  "segment": "SMB",
+  "country": "Mexico",
+  "mrr": 850,
+  "health_score": 55,
+  "open_tickets": 4,
+  "tickets_outside_sla": 1,
+  "last_meeting_days_ago": 20,
+  "main_module": "Integrations"
+}

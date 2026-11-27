@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /analyze",
+  "rawPath": "/analyze",
+  "headers": {
+    "content-type": "application/json",
+    "x-origin-verify": "<ORIGIN_VERIFY_SECRET>"
+  },
+  "requestContext": {
+    "http": {
+      "method": "POST",
+      "path": "/analyze"
+    }
+  },
+  "body": "{\"account_name\": \"Retail Norte Demo\", \"segment\": \"SMB\", \"country\": \"Mexico\", \"mrr\": 850, \"health_score\": 55, \"adoption_rate\": 45, \"last_nps\": -20, \"open_tickets\": 4, \"tickets_outside_sla\": 1, \"last_meeting_days_ago\": 20, \"main_module\": \"Integrations\"}",
+  "isBase64Encoded": false
+}

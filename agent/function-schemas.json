@@ -1,0 +1,47 @@
+{
+  "calculateRiskLevel": {
+    "functions": [
+      {
+        "name": "calculateRiskLevel",
+        "description": "Calcula el nivel de riesgo de churn de la cuenta en análisis a partir de sus señales de salud. Los datos de la cuenta llegan como atributo de sesión.",
+        "parameters": {
+          "account_name": {
+            "type": "string",
+            "description": "Nombre de la cuenta en análisis, solo para trazabilidad en los logs",
+            "required": false
+          }
+        }
+      }
+    ]
+  },
+  "recommendActionPlan": {
+    "functions": [
+      {
+        "name": "recommendActionPlan",
+        "description": "Genera el plan de acción recomendado para la cuenta en análisis según su nivel de riesgo.",
+        "parameters": {
+          "risk_level": {
+            "type": "string",
+            "description": "Nivel de riesgo entregado por calculateRiskLevel: Saludable, En Riesgo o Crítico",
+            "required": true
+          }
+        }
+      }
+    ]
+  },
+  "classifyEscalation": {
+    "functions": [
+      {
+        "name": "classifyEscalation",
+        "description": "Clasifica el área de escalamiento de la cuenta en análisis y si requiere Account Manager o visibilidad de liderazgo.",
+        "parameters": {
+          "risk_level": {
+            "type": "string",
+            "description": "Nivel de riesgo entregado por calculateRiskLevel: Saludable, En Riesgo o Crítico",
+            "required": true
+          }
+        }
+      }
+    ]
+  }
+}

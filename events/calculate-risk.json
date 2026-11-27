@@ -1,0 +1,18 @@
+{
+  "messageVersion": "1.0",
+  "agent": {
+    "name": "churnradar-agent",
+    "id": "<AGENT_ID>",
+    "alias": "TSTALIASID",
+    "version": "DRAFT"
+  },
+  "inputText": "Analiza el riesgo de churn de esta cuenta SaaS",
+  "sessionId": "test-session-001",
+  "promptSessionAttributes": {},
+  "sessionAttributes": {
+    "account_data": "{\"account_name\": \"Andes Mining Demo\", \"segment\": \"Enterprise\", \"country\": \"Chile\", \"mrr\": 4200, \"health_score\": 38, \"adoption_rate\": 24, \"last_nps\": -40, \"open_tickets\": 8, \"tickets_outside_sla\": 3, \"last_meeting_days_ago\": 35, \"main_module\": \"Reporting\"}"
+  },
+  "actionGroup": "calculateRiskLevel",
+  "function": "calculateRiskLevel",
+  "parameters": []
+}
