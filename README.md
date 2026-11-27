@@ -2,7 +2,7 @@
 
 Lab de AWS que construye un agente en Amazon Bedrock capaz de analizar las señales de salud de una cuenta SaaS y devolver nivel de riesgo, diagnóstico, plan de acción, área de escalamiento y resumen ejecutivo. El frontend se sirve desde un bucket S3 privado por CloudFront con OAC. El mismo CloudFront enruta `POST /analyze` a una HTTP API.
 
-📝 Artículo paso a paso en dev.to: [ChurnRadar: cómo construí un agente de IA para detectar riesgo de churn con Amazon Bedrock](<LINK_ARTICULO>)
+📝 Artículo paso a paso en dev.to: [ChurnRadar: cómo construí un agente de IA para detectar riesgo de churn con Amazon Bedrock](https://dev.to/franciscojeg78/churnradar-como-construi-un-agente-de-ia-para-detectar-riesgo-de-churn-con-amazon-bedrock-55mk)
 
 ![Arquitectura de ChurnRadar](diagram/arquitectura-churnradar.png)
 
